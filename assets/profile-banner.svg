@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">László Palkó</title><desc id="desc">Enterprise IT by profession. Technology enthusiast by nature.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081321"/><stop offset="1" stop-color="#142941"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#36c8df"/><stop offset="1" stop-color="#5591f4"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#90c8ea" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/><rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+<path d="M0 278H1200" stroke="url(#accent)" stroke-width="3" opacity=".8"/>
+<path d="M64 54H118" stroke="#38c9df" stroke-width="4" stroke-linecap="round"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="64" y="106" fill="#f3f8ff" font-size="54" font-weight="700" letter-spacing="-1">László Palkó</text>
+<text x="66" y="147" fill="#77dbea" font-size="22" font-weight="500">Enterprise IT by profession.</text>
+<text x="66" y="176" fill="#77dbea" font-size="22" font-weight="500">Technology enthusiast by nature.</text>
+<text x="66" y="228" fill="#b9c9dc" font-size="16" letter-spacing="1.5">INFRASTRUCTURE · AUTOMATION · OPEN SOURCE</text>
+</g>
+<g fill="none" stroke="#70b7d6" stroke-width="2" opacity=".65">
+<path d="M824 62H935V98M824 238H935V202M1008 98V72H1127M1008 202V228H1127M1015 150H1147M786 150H874"/>
+<circle cx="824" cy="62" r="4" fill="#38c9df"/><circle cx="824" cy="238" r="4" fill="#38c9df"/><circle cx="1127" cy="72" r="4" fill="#38c9df"/><circle cx="1127" cy="228" r="4" fill="#38c9df"/><circle cx="1147" cy="150" r="4" fill="#38c9df"/><circle cx="786" cy="150" r="4" fill="#38c9df"/>
+</g>
+<g stroke="#7abbd7" stroke-width="1.5">
+<rect x="868" y="92" width="154" height="116" rx="9" fill="#0b1c2d"/>
+<rect x="879" y="104" width="132" height="26" rx="4" fill="#193953"/><rect x="879" y="137" width="132" height="26" rx="4" fill="#193953"/><rect x="879" y="170" width="132" height="26" rx="4" fill="#193953"/>
+</g>
+<g fill="#4dd8c9"><circle cx="890" cy="117" r="3"/><circle cx="890" cy="150" r="3"/><circle cx="890" cy="183" r="3"/></g>
+<g stroke="#a1cce3" stroke-width="2" opacity=".65"><path d="M907 114H960M907 120H945M907 147H960M907 153H945M907 180H960M907 186H945"/><path d="M987 114v6m6-6v6m6-6v6M987 147v6m6-6v6m6-6v6M987 180v6m6-6v6m6-6v6"/></g>
+</svg>
