@@ -5,7 +5,6 @@
 **IT Infrastructure Architect · Systems Engineer · Open Source Contributor**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-László%20Palkó-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/laszlopalko/)
-[![GitHub followers](https://img.shields.io/github/followers/sclgroup?style=flat-square&logo=github&color=5089bd&label=Followers)](https://github.com/sclgroup?tab=followers)
 
 </div>
 
@@ -44,7 +43,7 @@ Away from enterprise IT, I explore home automation, local-first IoT, energy moni
 Community improvements to the custom ZHA quirk for a three-phase Zigbee energy meter: more complete measurements, alarm diagnostics, threshold configuration and local operation.
 
 [![Latest release](https://img.shields.io/github/v/release/sclgroup/Home-Assistant?style=flat-square&label=Latest%20release&color=2188a5)](https://github.com/sclgroup/Home-Assistant/releases)
-[![Repository stars](https://img.shields.io/github/stars/sclgroup/Home-Assistant?style=flat-square&logo=github&color=5089bd)](https://github.com/sclgroup/Home-Assistant/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/sclgroup/Home-Assistant?style=flat-square&label=Last%20commit&color=5089bd)](https://github.com/sclgroup/Home-Assistant/commits/main)
 
 ### [Home Assistant Core — Midea integration](https://github.com/home-assistant/core/pull/199235)
 
